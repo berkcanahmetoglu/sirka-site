@@ -1,0 +1,86 @@
+:root {
+  --bg: #0B0D14;
+  --surface: #141824;
+  --card: #1B2030;
+  --ink: #F1F3F8;
+  --muted: rgba(241, 243, 248, 0.60);
+  --faint: rgba(241, 243, 248, 0.38);
+  --border: rgba(242, 176, 78, 0.16);
+  --accent: #F2B04E;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+.wrap { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+
+.hero {
+  background: linear-gradient(180deg, #0B0D14 0%, #111527 100%);
+  padding: 64px 0 48px;
+  text-align: center;
+  border-bottom: 1px solid var(--border);
+}
+.mark { margin-bottom: 16px; }
+h1 {
+  font-size: 34px;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+  margin: 0 0 8px;
+}
+.tag { color: var(--accent); font-weight: 600; margin: 0 0 24px; }
+.lede { color: var(--muted); font-size: 17px; line-height: 1.55; margin: 0; }
+
+main { padding: 48px 0; }
+
+.cards { display: grid; gap: 16px; margin-bottom: 64px; }
+@media (min-width: 700px) { .cards { grid-template-columns: repeat(3, 1fr); } }
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 20px;
+}
+.card h2 { font-size: 17px; font-weight: 600; margin: 0 0 8px; }
+.card p { color: var(--muted); font-size: 15px; margin: 0; }
+
+h2 { font-size: 22px; font-weight: 600; letter-spacing: -0.3px; margin: 0 0 16px; }
+h3 { font-size: 17px; font-weight: 600; margin: 40px 0 12px; }
+
+.support p { margin: 0 0 8px; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+dl { margin: 0; }
+dt { font-weight: 600; margin-top: 20px; }
+dd { margin: 6px 0 0; color: var(--muted); font-size: 15px; }
+
+.muted { color: var(--muted); }
+.small { font-size: 13px; }
+
+/* hukuki sayfalar */
+.legal { padding: 48px 0 64px; }
+.legal h1 { text-align: left; font-size: 28px; margin-bottom: 8px; }
+.legal .updated { color: var(--faint); font-size: 13px; margin: 0 0 32px; }
+.legal h2 { font-size: 19px; margin: 36px 0 10px; }
+.legal p, .legal li { color: var(--muted); font-size: 15px; line-height: 1.6; }
+.legal ul { padding-left: 20px; }
+.legal li { margin-bottom: 6px; }
+.legal strong { color: var(--ink); }
+
+footer {
+  border-top: 1px solid var(--border);
+  padding: 32px 24px 48px;
+  text-align: center;
+}
+footer nav { display: flex; gap: 24px; justify-content: center; flex-wrap: wrap; margin-bottom: 16px; }
+footer nav a { font-size: 15px; font-weight: 600; }
